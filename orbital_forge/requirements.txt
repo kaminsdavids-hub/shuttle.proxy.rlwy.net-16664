@@ -1,0 +1,16 @@
+# OrbitalForge core (lean for first development + DGX aarch64 compatibility)
+numpy>=1.26
+scipy>=1.13
+pandas>=2.2
+matplotlib>=3.8
+# For later heavy parallel work on the DGX pair:
+# ray[default]>=2.40
+# joblib>=1.4
+
+# Optional but recommended for production-grade orbital work later:
+# astropy
+# poliastro
+# sgp4
+
+# For the Invention Machine integration (already present in the monorepo):
+# The joint evaluator and firmware bridges are imported dynamically.

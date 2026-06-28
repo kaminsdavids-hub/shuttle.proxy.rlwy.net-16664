@@ -1,0 +1,21 @@
+[project]
+name = "maniflood"
+version = "0.1.0"
+description = "Maniflood Mega-Constellation Management, Optimization & Invention System"
+requires-python = ">=3.10"
+dependencies = [
+  "numpy>=1.26.0",
+]
+
+[project.optional-dependencies]
+test = [
+  "pytest>=8.0.0",
+  "pytest-cov>=5.0.0",
+]
+
+[tool.setuptools.packages.find]
+include = ["orbital_forge*", "validators*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-v --tb=short"
